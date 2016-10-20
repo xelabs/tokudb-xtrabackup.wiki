@@ -1,0 +1,2 @@
+TokuDB Xtrabackup only works when the **'tokudb_data_dir' with default**(The default value is the MySQL data directory).   
+BTW, You should not need to modify this parameter since TokuDB puts the database files in separate directories(PS5.7 version).
